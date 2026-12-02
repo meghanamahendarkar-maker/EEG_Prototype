@@ -1,0 +1,6 @@
+
+models/** -text
+experiments/** -text
+*.edf binary
+*.pt binary
+*.joblib binary

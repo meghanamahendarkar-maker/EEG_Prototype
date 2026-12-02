@@ -1,0 +1,148 @@
+{
+  "S009R04.edf": {
+    "accepted": 15
+  },
+  "S009R06.edf": {
+    "accepted": 0,
+    "reason": "No usable imagery trials under this configuration."
+  },
+  "S009R08.edf": {
+    "accepted": 7
+  },
+  "S009R10.edf": {
+    "accepted": 15
+  },
+  "S009R12.edf": {
+    "accepted": 9
+  },
+  "S009R14.edf": {
+    "accepted": 0,
+    "reason": "No usable imagery trials under this configuration."
+  },
+  "S010R04.edf": {
+    "accepted": 14
+  },
+  "S010R06.edf": {
+    "accepted": 15
+  },
+  "S010R08.edf": {
+    "accepted": 15
+  },
+  "S010R10.edf": {
+    "accepted": 14
+  },
+  "S010R12.edf": {
+    "accepted": 15
+  },
+  "S010R14.edf": {
+    "accepted": 15
+  },
+  "S035R04.edf": {
+    "accepted": 15
+  },
+  "S035R06.edf": {
+    "accepted": 15
+  },
+  "S035R08.edf": {
+    "accepted": 15
+  },
+  "S035R10.edf": {
+    "accepted": 15
+  },
+  "S035R12.edf": {
+    "accepted": 15
+  },
+  "S035R14.edf": {
+    "accepted": 15
+  },
+  "S036R04.edf": {
+    "accepted": 15
+  },
+  "S036R06.edf": {
+    "accepted": 15
+  },
+  "S036R08.edf": {
+    "accepted": 15
+  },
+  "S036R10.edf": {
+    "accepted": 14
+  },
+  "S036R12.edf": {
+    "accepted": 15
+  },
+  "S036R14.edf": {
+    "accepted": 15
+  },
+  "S037R04.edf": {
+    "accepted": 15
+  },
+  "S037R06.edf": {
+    "accepted": 15
+  },
+  "S037R08.edf": {
+    "accepted": 15
+  },
+  "S037R10.edf": {
+    "accepted": 15
+  },
+  "S037R12.edf": {
+    "accepted": 15
+  },
+  "S037R14.edf": {
+    "accepted": 15
+  },
+  "S038R04.edf": {
+    "accepted": 15
+  },
+  "S038R06.edf": {
+    "accepted": 15
+  },
+  "S038R08.edf": {
+    "accepted": 15
+  },
+  "S038R10.edf": {
+    "accepted": 15
+  },
+  "S038R12.edf": {
+    "accepted": 15
+  },
+  "S038R14.edf": {
+    "accepted": 15
+  },
+  "S039R04.edf": {
+    "accepted": 15
+  },
+  "S039R06.edf": {
+    "accepted": 13
+  },
+  "S039R08.edf": {
+    "accepted": 14
+  },
+  "S039R10.edf": {
+    "accepted": 15
+  },
+  "S039R12.edf": {
+    "accepted": 14
+  },
+  "S039R14.edf": {
+    "accepted": 12
+  },
+  "S040R04.edf": {
+    "accepted": 15
+  },
+  "S040R06.edf": {
+    "accepted": 15
+  },
+  "S040R08.edf": {
+    "accepted": 15
+  },
+  "S040R10.edf": {
+    "accepted": 15
+  },
+  "S040R12.edf": {
+    "accepted": 15
+  },
+  "S040R14.edf": {
+    "accepted": 15
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "recording": "S011R04.edf",
+  "trials": 14,
+  "batch_ms_median": 19.482386999698065,
+  "batch_ms_per_trial": 1.3915990714070046,
+  "repeats": 5,
+  "sampled_process_peak_mib": 297.9,
+  "rss_interval_ms": 5
+}

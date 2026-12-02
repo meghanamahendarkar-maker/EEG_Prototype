@@ -1,0 +1,110 @@
+{
+  "name": "MiniRocket",
+  "classes": 2,
+  "seed": 202,
+  "chosen": {
+    "alpha": 10
+  },
+  "curve": [
+    {
+      "alpha": 10,
+      "validation_balanced_accuracy": 0.5708141727594535
+    },
+    {
+      "alpha": 100,
+      "validation_balanced_accuracy": 0.5468620769510703
+    },
+    {
+      "alpha": 1000,
+      "validation_balanced_accuracy": 0.5523869388295233
+    }
+  ],
+  "train": {
+    "accuracy": 0.8931000971817298,
+    "balanced_accuracy": 0.8931513706230964,
+    "macro_f1": 0.8930900002928006,
+    "precision": 0.8933594137574237,
+    "recall": 0.8931513706230964,
+    "matrix": [
+      [
+        909,
+        124
+      ],
+      [
+        96,
+        929
+      ]
+    ],
+    "report": {
+      "0": {
+        "precision": 0.9044776119402985,
+        "recall": 0.8799612778315585,
+        "f1-score": 0.8920510304219823,
+        "support": 1033.0
+      },
+      "1": {
+        "precision": 0.8822412155745489,
+        "recall": 0.9063414634146342,
+        "f1-score": 0.8941289701636189,
+        "support": 1025.0
+      },
+      "accuracy": 0.8931000971817298,
+      "macro avg": {
+        "precision": 0.8933594137574237,
+        "recall": 0.8931513706230964,
+        "f1-score": 0.8930900002928006,
+        "support": 2058.0
+      },
+      "weighted avg": {
+        "precision": 0.8934026331867061,
+        "recall": 0.8931000971817298,
+        "f1-score": 0.8930859615372289,
+        "support": 2058.0
+      }
+    }
+  },
+  "validation": {
+    "accuracy": 0.5689655172413793,
+    "balanced_accuracy": 0.5708141727594535,
+    "macro_f1": 0.5687376074025116,
+    "precision": 0.5712289108515524,
+    "recall": 0.5708141727594535,
+    "matrix": [
+      [
+        95,
+        86
+      ],
+      [
+        64,
+        103
+      ]
+    ],
+    "report": {
+      "0": {
+        "precision": 0.5974842767295597,
+        "recall": 0.5248618784530387,
+        "f1-score": 0.5588235294117647,
+        "support": 181.0
+      },
+      "1": {
+        "precision": 0.544973544973545,
+        "recall": 0.6167664670658682,
+        "f1-score": 0.5786516853932584,
+        "support": 167.0
+      },
+      "accuracy": 0.5689655172413793,
+      "macro avg": {
+        "precision": 0.5712289108515524,
+        "recall": 0.5708141727594535,
+        "f1-score": 0.5687376074025116,
+        "support": 348.0
+      },
+      "weighted avg": {
+        "precision": 0.5722851612029665,
+        "recall": 0.5689655172413793,
+        "f1-score": 0.568338765184493,
+        "support": 348.0
+      }
+    }
+  }
+}

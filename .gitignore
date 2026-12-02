@@ -1,0 +1,10 @@
+.venv/
+node_modules/
+var/
+datasets/
+__pycache__/
+.pytest_cache/
+dist/
+offline/
+
+experiments/

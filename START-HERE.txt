@@ -1,0 +1,15 @@
+NEUROFIELD / WINDOWS
+1. Extract the entire ZIP to a short local path, e.g. C:\EEG.
+2. In the extracted neurofield folder, open Neurofield-Demo.html for offline playback.
+3. For real EDF inference install 64-bit Python 3.12 with the py launcher.
+4. Double-click Setup-Windows.cmd once with internet access. Wait for Setup complete.
+5. Double-click Start-Neurofield.cmd. Leave the worker and API windows open.
+6. Open http://127.0.0.1:8000 in Firefox. Select Real inference > Upload > Load sample recording, then Results > choose a model > Queue inference.
+7. Open the same neurofield folder in VS Code to edit the project. No Codex extension or Node.js is required for the supplied prebuilt app.
+
+The web app uses the v1/v2 bundles in models/. The later experiments run separately from the root using the same Python environment. See docs/v3-README.md and docs/v4-README.md. Examples:
+.\.venv\Scripts\python.exe -m research.predict_covariance samples/S073R04.edf --classes 2 --model CNN
+.\.venv\Scripts\python.exe -m research.predict_spatial samples/S011R04.edf --classes 4 --model DNN
+
+The five-seed runs and the single seed-606 rerun are under experiments/. The latest rerun's metrics are in experiments/seed-606/results.csv. The README.md covers development and frontend rebuilding. The full training corpus is optional. To fetch the original EDFs for all 80 participants, open PowerShell in this folder and run:
+.\.venv\Scripts\python.exe -m research.download --subjects (1..80)

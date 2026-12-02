@@ -1,0 +1,543 @@
+{
+  "S001R04.edf": {
+    "accepted": 15
+  },
+  "S001R06.edf": {
+    "accepted": 14
+  },
+  "S001R08.edf": {
+    "accepted": 15
+  },
+  "S001R10.edf": {
+    "accepted": 15
+  },
+  "S001R12.edf": {
+    "accepted": 15
+  },
+  "S001R14.edf": {
+    "accepted": 15
+  },
+  "S002R04.edf": {
+    "accepted": 15
+  },
+  "S002R06.edf": {
+    "accepted": 15
+  },
+  "S002R08.edf": {
+    "accepted": 15
+  },
+  "S002R10.edf": {
+    "accepted": 15
+  },
+  "S002R12.edf": {
+    "accepted": 15
+  },
+  "S002R14.edf": {
+    "accepted": 15
+  },
+  "S003R04.edf": {
+    "accepted": 15
+  },
+  "S003R06.edf": {
+    "accepted": 14
+  },
+  "S003R08.edf": {
+    "accepted": 14
+  },
+  "S003R10.edf": {
+    "accepted": 15
+  },
+  "S003R12.edf": {
+    "accepted": 15
+  },
+  "S003R14.edf": {
+    "accepted": 15
+  },
+  "S004R04.edf": {
+    "accepted": 15
+  },
+  "S004R06.edf": {
+    "accepted": 15
+  },
+  "S004R08.edf": {
+    "accepted": 15
+  },
+  "S004R10.edf": {
+    "accepted": 15
+  },
+  "S004R12.edf": {
+    "accepted": 15
+  },
+  "S004R14.edf": {
+    "accepted": 15
+  },
+  "S005R04.edf": {
+    "accepted": 15
+  },
+  "S005R06.edf": {
+    "accepted": 15
+  },
+  "S005R08.edf": {
+    "accepted": 15
+  },
+  "S005R10.edf": {
+    "accepted": 15
+  },
+  "S005R12.edf": {
+    "accepted": 15
+  },
+  "S005R14.edf": {
+    "accepted": 15
+  },
+  "S006R04.edf": {
+    "accepted": 15
+  },
+  "S006R06.edf": {
+    "accepted": 15
+  },
+  "S006R08.edf": {
+    "accepted": 15
+  },
+  "S006R10.edf": {
+    "accepted": 15
+  },
+  "S006R12.edf": {
+    "accepted": 15
+  },
+  "S006R14.edf": {
+    "accepted": 15
+  },
+  "S007R04.edf": {
+    "accepted": 15
+  },
+  "S007R06.edf": {
+    "accepted": 15
+  },
+  "S007R08.edf": {
+    "accepted": 15
+  },
+  "S007R10.edf": {
+    "accepted": 15
+  },
+  "S007R12.edf": {
+    "accepted": 15
+  },
+  "S007R14.edf": {
+    "accepted": 15
+  },
+  "S008R04.edf": {
+    "accepted": 15
+  },
+  "S008R06.edf": {
+    "accepted": 15
+  },
+  "S008R08.edf": {
+    "accepted": 15
+  },
+  "S008R10.edf": {
+    "accepted": 15
+  },
+  "S008R12.edf": {
+    "accepted": 15
+  },
+  "S008R14.edf": {
+    "accepted": 15
+  },
+  "S013R04.edf": {
+    "accepted": 15
+  },
+  "S013R06.edf": {
+    "accepted": 15
+  },
+  "S013R08.edf": {
+    "accepted": 9
+  },
+  "S013R10.edf": {
+    "accepted": 14
+  },
+  "S013R12.edf": {
+    "accepted": 1
+  },
+  "S013R14.edf": {
+    "accepted": 13
+  },
+  "S014R04.edf": {
+    "accepted": 15
+  },
+  "S014R06.edf": {
+    "accepted": 15
+  },
+  "S014R08.edf": {
+    "accepted": 15
+  },
+  "S014R10.edf": {
+    "accepted": 15
+  },
+  "S014R12.edf": {
+    "accepted": 15
+  },
+  "S014R14.edf": {
+    "accepted": 15
+  },
+  "S015R04.edf": {
+    "accepted": 15
+  },
+  "S015R06.edf": {
+    "accepted": 15
+  },
+  "S015R08.edf": {
+    "accepted": 15
+  },
+  "S015R10.edf": {
+    "accepted": 15
+  },
+  "S015R12.edf": {
+    "accepted": 15
+  },
+  "S015R14.edf": {
+    "accepted": 15
+  },
+  "S016R04.edf": {
+    "accepted": 15
+  },
+  "S016R06.edf": {
+    "accepted": 15
+  },
+  "S016R08.edf": {
+    "accepted": 15
+  },
+  "S016R10.edf": {
+    "accepted": 15
+  },
+  "S016R12.edf": {
+    "accepted": 15
+  },
+  "S016R14.edf": {
+    "accepted": 15
+  },
+  "S017R04.edf": {
+    "accepted": 14
+  },
+  "S017R06.edf": {
+    "accepted": 14
+  },
+  "S017R08.edf": {
+    "accepted": 11
+  },
+  "S017R10.edf": {
+    "accepted": 1
+  },
+  "S017R12.edf": {
+    "accepted": 0,
+    "reason": "No usable imagery trials under this configuration."
+  },
+  "S017R14.edf": {
+    "accepted": 2
+  },
+  "S018R04.edf": {
+    "accepted": 15
+  },
+  "S018R06.edf": {
+    "accepted": 15
+  },
+  "S018R08.edf": {
+    "accepted": 15
+  },
+  "S018R10.edf": {
+    "accepted": 15
+  },
+  "S018R12.edf": {
+    "accepted": 15
+  },
+  "S018R14.edf": {
+    "accepted": 15
+  },
+  "S019R04.edf": {
+    "accepted": 15
+  },
+  "S019R06.edf": {
+    "accepted": 15
+  },
+  "S019R08.edf": {
+    "accepted": 15
+  },
+  "S019R10.edf": {
+    "accepted": 15
+  },
+  "S019R12.edf": {
+    "accepted": 15
+  },
+  "S019R14.edf": {
+    "accepted": 15
+  },
+  "S020R04.edf": {
+    "accepted": 15
+  },
+  "S020R06.edf": {
+    "accepted": 15
+  },
+  "S020R08.edf": {
+    "accepted": 15
+  },
+  "S020R10.edf": {
+    "accepted": 15
+  },
+  "S020R12.edf": {
+    "accepted": 15
+  },
+  "S020R14.edf": {
+    "accepted": 15
+  },
+  "S021R04.edf": {
+    "accepted": 15
+  },
+  "S021R06.edf": {
+    "accepted": 10
+  },
+  "S021R08.edf": {
+    "accepted": 3
+  },
+  "S021R10.edf": {
+    "accepted": 15
+  },
+  "S021R12.edf": {
+    "accepted": 4
+  },
+  "S021R14.edf": {
+    "accepted": 15
+  },
+  "S022R04.edf": {
+    "accepted": 14
+  },
+  "S022R06.edf": {
+    "accepted": 14
+  },
+  "S022R08.edf": {
+    "accepted": 15
+  },
+  "S022R10.edf": {
+    "accepted": 14
+  },
+  "S022R12.edf": {
+    "accepted": 15
+  },
+  "S022R14.edf": {
+    "accepted": 15
+  },
+  "S023R04.edf": {
+    "accepted": 15
+  },
+  "S023R06.edf": {
+    "accepted": 15
+  },
+  "S023R08.edf": {
+    "accepted": 15
+  },
+  "S023R10.edf": {
+    "accepted": 15
+  },
+  "S023R12.edf": {
+    "accepted": 14
+  },
+  "S023R14.edf": {
+    "accepted": 14
+  },
+  "S024R04.edf": {
+    "accepted": 15
+  },
+  "S024R06.edf": {
+    "accepted": 13
+  },
+  "S024R08.edf": {
+    "accepted": 12
+  },
+  "S024R10.edf": {
+    "accepted": 8
+  },
+  "S024R12.edf": {
+    "accepted": 11
+  },
+  "S024R14.edf": {
+    "accepted": 12
+  },
+  "S025R04.edf": {
+    "accepted": 15
+  },
+  "S025R06.edf": {
+    "accepted": 15
+  },
+  "S025R08.edf": {
+    "accepted": 15
+  },
+  "S025R10.edf": {
+    "accepted": 15
+  },
+  "S025R12.edf": {
+    "accepted": 15
+  },
+  "S025R14.edf": {
+    "accepted": 15
+  },
+  "S026R04.edf": {
+    "accepted": 15
+  },
+  "S026R06.edf": {
+    "accepted": 15
+  },
+  "S026R08.edf": {
+    "accepted": 15
+  },
+  "S026R10.edf": {
+    "accepted": 15
+  },
+  "S026R12.edf": {
+    "accepted": 15
+  },
+  "S026R14.edf": {
+    "accepted": 15
+  },
+  "S027R04.edf": {
+    "accepted": 14
+  },
+  "S027R06.edf": {
+    "accepted": 14
+  },
+  "S027R08.edf": {
+    "accepted": 15
+  },
+  "S027R10.edf": {
+    "accepted": 15
+  },
+  "S027R12.edf": {
+    "accepted": 15
+  },
+  "S027R14.edf": {
+    "accepted": 15
+  },
+  "S028R04.edf": {
+    "accepted": 15
+  },
+  "S028R06.edf": {
+    "accepted": 14
+  },
+  "S028R08.edf": {
+    "accepted": 15
+  },
+  "S028R10.edf": {
+    "accepted": 15
+  },
+  "S028R12.edf": {
+    "accepted": 14
+  },
+  "S028R14.edf": {
+    "accepted": 13
+  },
+  "S029R04.edf": {
+    "accepted": 15
+  },
+  "S029R06.edf": {
+    "accepted": 15
+  },
+  "S029R08.edf": {
+    "accepted": 15
+  },
+  "S029R10.edf": {
+    "accepted": 15
+  },
+  "S029R12.edf": {
+    "accepted": 15
+  },
+  "S029R14.edf": {
+    "accepted": 15
+  },
+  "S030R04.edf": {
+    "accepted": 15
+  },
+  "S030R06.edf": {
+    "accepted": 15
+  },
+  "S030R08.edf": {
+    "accepted": 15
+  },
+  "S030R10.edf": {
+    "accepted": 15
+  },
+  "S030R12.edf": {
+    "accepted": 15
+  },
+  "S030R14.edf": {
+    "accepted": 15
+  },
+  "S031R04.edf": {
+    "accepted": 15
+  },
+  "S031R06.edf": {
+    "accepted": 15
+  },
+  "S031R08.edf": {
+    "accepted": 15
+  },
+  "S031R10.edf": {
+    "accepted": 15
+  },
+  "S031R12.edf": {
+    "accepted": 15
+  },
+  "S031R14.edf": {
+    "accepted": 15
+  },
+  "S032R04.edf": {
+    "accepted": 13
+  },
+  "S032R06.edf": {
+    "accepted": 15
+  },
+  "S032R08.edf": {
+    "accepted": 15
+  },
+  "S032R10.edf": {
+    "accepted": 15
+  },
+  "S032R12.edf": {
+    "accepted": 15
+  },
+  "S032R14.edf": {
+    "accepted": 10
+  },
+  "S033R04.edf": {
+    "accepted": 15
+  },
+  "S033R06.edf": {
+    "accepted": 15
+  },
+  "S033R08.edf": {
+    "accepted": 15
+  },
+  "S033R10.edf": {
+    "accepted": 15
+  },
+  "S033R12.edf": {
+    "accepted": 15
+  },
+  "S033R14.edf": {
+    "accepted": 15
+  },
+  "S034R04.edf": {
+    "accepted": 15
+  },
+  "S034R06.edf": {
+    "accepted": 15
+  },
+  "S034R08.edf": {
+    "accepted": 15
+  },
+  "S034R10.edf": {
+    "accepted": 15
+  },
+  "S034R12.edf": {
+    "accepted": 15
+  },
+  "S034R14.edf": {
+    "accepted": 15
+  }
+}

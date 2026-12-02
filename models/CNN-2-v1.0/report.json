@@ -1,0 +1,227 @@
+{
+  "name": "CNN",
+  "architecture": "Temporal convolution \u2192 spatial convolution \u2192 squared activation \u2192 pooled log power \u2192 linear head",
+  "version": "1.0",
+  "file": "weights.pt",
+  "sha256": "a0479a816c4868f2e6d88fad4750a631646f9737b928997be601193a803e29c4",
+  "dataset": "PhysioNet EEGMMIDB 1.0.0",
+  "classes": [
+    "Left fist",
+    "Right fist"
+  ],
+  "preprocess": {
+    "version": 1,
+    "channels": [
+      "FC3",
+      "FCZ",
+      "FC4",
+      "C3",
+      "CZ",
+      "C4",
+      "CP3",
+      "CPZ",
+      "CP4"
+    ],
+    "low": 8.0,
+    "high": 30.0,
+    "rate": 160,
+    "offset": 0.5,
+    "seconds": 3.0,
+    "reject_uv": 350.0
+  },
+  "config": {
+    "seed": 42,
+    "train": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "validation": [
+      9,
+      10
+    ],
+    "test": [
+      11,
+      12
+    ],
+    "runs": [
+      4,
+      6,
+      8,
+      10,
+      12,
+      14
+    ],
+    "epochs": 24,
+    "patience": 5,
+    "batch_size": 32,
+    "learning_rate": 0.002,
+    "kernels": 840,
+    "ridge_alphas": [
+      0.1,
+      1,
+      10,
+      100
+    ],
+    "version": "1.0"
+  },
+  "split_sizes": [
+    360,
+    90,
+    90
+  ],
+  "curve": [
+    {
+      "epoch": 1,
+      "train": 0.7168266786469354,
+      "validation": 0.6938741207122803
+    },
+    {
+      "epoch": 2,
+      "train": 0.696094524860382,
+      "validation": 0.7032303810119629
+    },
+    {
+      "epoch": 3,
+      "train": 0.6802295870251126,
+      "validation": 0.7242475748062134
+    },
+    {
+      "epoch": 4,
+      "train": 0.6712827894422743,
+      "validation": 0.7013052701950073
+    },
+    {
+      "epoch": 5,
+      "train": 0.651807247267829,
+      "validation": 0.7132319211959839
+    },
+    {
+      "epoch": 6,
+      "train": 0.6364836348427667,
+      "validation": 0.7160499691963196
+    }
+  ],
+  "validation": {
+    "accuracy": 0.4777777777777778,
+    "balanced_accuracy": 0.49553571428571425,
+    "macro_f1": 0.44770857814336074,
+    "precision": 0.4937888198757764,
+    "recall": 0.49553571428571425,
+    "matrix": [
+      [
+        11,
+        37
+      ],
+      [
+        10,
+        32
+      ]
+    ],
+    "report": {
+      "0": {
+        "precision": 0.5238095238095238,
+        "recall": 0.22916666666666666,
+        "f1-score": 0.3188405797101449,
+        "support": 48.0
+      },
+      "1": {
+        "precision": 0.463768115942029,
+        "recall": 0.7619047619047619,
+        "f1-score": 0.5765765765765766,
+        "support": 42.0
+      },
+      "accuracy": 0.4777777777777778,
+      "macro avg": {
+        "precision": 0.4937888198757764,
+        "recall": 0.49553571428571425,
+        "f1-score": 0.44770857814336074,
+        "support": 90.0
+      },
+      "weighted avg": {
+        "precision": 0.49579020013802627,
+        "recall": 0.4777777777777778,
+        "f1-score": 0.439117378247813,
+        "support": 90.0
+      }
+    }
+  },
+  "test": {
+    "accuracy": 0.5888888888888889,
+    "balanced_accuracy": 0.5914031620553359,
+    "macro_f1": 0.5847362514029181,
+    "precision": 0.596103896103896,
+    "recall": 0.5914031620553359,
+    "matrix": [
+      [
+        31,
+        13
+      ],
+      [
+        24,
+        22
+      ]
+    ],
+    "report": {
+      "0": {
+        "precision": 0.5636363636363636,
+        "recall": 0.7045454545454546,
+        "f1-score": 0.6262626262626263,
+        "support": 44.0
+      },
+      "1": {
+        "precision": 0.6285714285714286,
+        "recall": 0.4782608695652174,
+        "f1-score": 0.5432098765432098,
+        "support": 46.0
+      },
+      "accuracy": 0.5888888888888889,
+      "macro avg": {
+        "precision": 0.596103896103896,
+        "recall": 0.5914031620553359,
+        "f1-score": 0.5847362514029181,
+        "support": 90.0
+      },
+      "weighted avg": {
+        "precision": 0.5968253968253967,
+        "recall": 0.5888888888888889,
+        "f1-score": 0.5838134430727023,
+        "support": 90.0
+      }
+    }
+  },
+  "groups": {
+    "subject": {
+      "11": {
+        "n": 45,
+        "accuracy": 0.4666666666666667
+      },
+      "12": {
+        "n": 45,
+        "accuracy": 0.7111111111111111
+      }
+    },
+    "run": {
+      "4": {
+        "n": 30,
+        "accuracy": 0.5333333333333333
+      },
+      "8": {
+        "n": 30,
+        "accuracy": 0.7
+      },
+      "12": {
+        "n": 30,
+        "accuracy": 0.5333333333333333
+      }
+    }
+  },
+  "train_seconds": 1.8090390280003703,
+  "ms_per_trial": 0.07091858888593884,
+  "heldout_sha256": "924d6edbf0906550413d0396081edb359b07e4f002fab79e79f38280bed97d2b"
+}

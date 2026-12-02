@@ -1,0 +1,290 @@
+{
+  "name": "CNN-LSTM",
+  "representation": "motor-bands-v2",
+  "version": "2.0",
+  "dataset": "PhysioNet EEGMMIDB 1.0.0",
+  "architecture": "Sensorimotor spectral windows \u2192 pointwise and depthwise temporal convolutions \u2192 bidirectional LSTM \u2192 pooled classifier",
+  "classes": [
+    "Left fist",
+    "Right fist",
+    "Both fists",
+    "Both feet"
+  ],
+  "preprocess": {
+    "version": 2,
+    "channels": [
+      "FC5",
+      "FC3",
+      "FC1",
+      "FCZ",
+      "FC2",
+      "FC4",
+      "FC6",
+      "C5",
+      "C3",
+      "C1",
+      "CZ",
+      "C2",
+      "C4",
+      "C6",
+      "CP5",
+      "CP3",
+      "CP1",
+      "CPZ",
+      "CP2",
+      "CP4",
+      "CP6"
+    ],
+    "low": 4.0,
+    "high": 38.0,
+    "rate": 160,
+    "offset": 0.5,
+    "seconds": 3.0,
+    "reject_uv": 350.0,
+    "baseline_samples": 240
+  },
+  "file": "weights.pt",
+  "config": {
+    "version": "2.0",
+    "seed": 101,
+    "train": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+    ],
+    "validation": [
+      9,
+      10,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
+    ],
+    "test": [
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48
+    ],
+    "runs": [
+      4,
+      6,
+      8,
+      10,
+      12,
+      14
+    ],
+    "epochs": 50,
+    "patience": 10,
+    "batch_size": 96,
+    "preprocess": {
+      "version": 2,
+      "channels": [
+        "FC5",
+        "FC3",
+        "FC1",
+        "FCZ",
+        "FC2",
+        "FC4",
+        "FC6",
+        "C5",
+        "C3",
+        "C1",
+        "CZ",
+        "C2",
+        "C4",
+        "C6",
+        "CP5",
+        "CP3",
+        "CP1",
+        "CPZ",
+        "CP2",
+        "CP4",
+        "CP6"
+      ],
+      "low": 4.0,
+      "high": 38.0,
+      "rate": 160,
+      "offset": 0.5,
+      "seconds": 3.0,
+      "reject_uv": 350.0,
+      "baseline_samples": 240
+    },
+    "candidates": [
+      {
+        "width": 48,
+        "dropout": 0.35,
+        "lr": 0.001,
+        "weight_decay": 0.003
+      },
+      {
+        "width": 96,
+        "dropout": 0.5,
+        "lr": 0.0006,
+        "weight_decay": 0.01
+      },
+      {
+        "width": 128,
+        "dropout": 0.25,
+        "lr": 0.0008,
+        "weight_decay": 0.005
+      }
+    ],
+    "kernels": [
+      840,
+      2520
+    ],
+    "alphas": [
+      1,
+      10,
+      100,
+      1000
+    ],
+    "augmentation": "random 0 or 32 sample within-epoch offset; training-only feature jitter SD 0.04 for neural models",
+    "selection": "maximum validation balanced accuracy; tie: smaller validation cross-entropy for neural models, first candidate for ridge"
+  },
+  "seed": 101,
+  "selected": {
+    "width": 48,
+    "dropout": 0.35,
+    "lr": 0.001,
+    "weight_decay": 0.003,
+    "profile": "Pre-cue referenced",
+    "epoch": 1
+  },
+  "curve": [
+    {
+      "epoch": 1,
+      "train": 1.3127121925354004,
+      "validation": 1.4129213094711304,
+      "train_accuracy": 0.3873486816883087,
+      "validation_accuracy": 0.2777777910232544,
+      "validation_balanced_accuracy": 0.27842172142118216,
+      "lr": 0.001
+    },
+    {
+      "epoch": 2,
+      "train": 1.2602201700210571,
+      "validation": 1.4148824214935303,
+      "train_accuracy": 0.4357672929763794,
+      "validation_accuracy": 0.2687687575817108,
+      "validation_balanced_accuracy": 0.2687786463648081,
+      "lr": 0.001
+    },
+    {
+      "epoch": 3,
+      "train": 1.2032638788223267,
+      "validation": 1.4547041654586792,
+      "train_accuracy": 0.472471684217453,
+      "validation_accuracy": 0.2702702581882477,
+      "validation_balanced_accuracy": 0.269729595631361,
+      "lr": 0.001
+    },
+    {
+      "epoch": 4,
+      "train": 1.1532841920852661,
+      "validation": 1.492048978805542,
+      "train_accuracy": 0.5052713751792908,
+      "validation_accuracy": 0.2702702581882477,
+      "validation_balanced_accuracy": 0.2695612059906125,
+      "lr": 0.001
+    },
+    {
+      "epoch": 5,
+      "train": 1.1044273376464844,
+      "validation": 1.5163588523864746,
+      "train_accuracy": 0.5368996262550354,
+      "validation_accuracy": 0.27177175879478455,
+      "validation_balanced_accuracy": 0.2716534174978733,
+      "lr": 0.001
+    },
+    {
+      "epoch": 6,
+      "train": 1.0739327669143677,
+      "validation": 1.5714428424835205,
+      "train_accuracy": 0.5536899566650391,
+      "validation_accuracy": 0.2687687575817108,
+      "validation_balanced_accuracy": 0.26872944086790085,
+      "lr": 0.0005
+    },
+    {
+      "epoch": 7,
+      "train": 1.0438826084136963,
+      "validation": 1.582228660583496,
+      "train_accuracy": 0.5661850571632385,
+      "validation_accuracy": 0.25525525212287903,
+      "validation_balanced_accuracy": 0.2547904569655657,
+      "lr": 0.0005
+    },
+    {
+      "epoch": 8,
+      "train": 1.0162431001663208,
+      "validation": 1.6324987411499023,
+      "train_accuracy": 0.5845372676849365,
+      "validation_accuracy": 0.25075075030326843,
+      "validation_balanced_accuracy": 0.2506662365049124,
+      "lr": 0.0005
+    },
+    {
+      "epoch": 9,
+      "train": 0.9920316338539124,
+      "validation": 1.633845567703247,
+      "train_accuracy": 0.5931276679039001,
+      "validation_accuracy": 0.25525525212287903,
+      "validation_balanced_accuracy": 0.2547797877341509,
+      "lr": 0.0005
+    },
+    {
+      "epoch": 10,
+      "train": 0.9736781120300293,
+      "validation": 1.6456042528152466,
+      "train_accuracy": 0.6149941682815552,
+      "validation_accuracy": 0.25525525212287903,
+      "validation_balanced_accuracy": 0.25453649647533894,
+      "lr": 0.00025
+    },
+    {
+      "epoch": 11,
+      "train": 0.9606639742851257,
+      "validation": 1.6736921072006226,
+      "train_accuracy": 0.6196798086166382,
+      "validation_accuracy": 0.2597597539424896,
+      "validation_balanced_accuracy": 0.25958361104130745,
+      "lr": 0.00025
+    }
+  ],
+  "sha256": "d579ef140e67f0af0242d5a3ebf3e7786dd1962d9f36bcea5e12a4d8d01ed963"
+}
